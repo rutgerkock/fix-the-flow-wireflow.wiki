@@ -12,6 +12,7 @@
 Na de presentatie de intructions.md doorgelezen, besloten de taak in Figma te maken. Plan is om een interactieve manier om de app van de opdrachtgever te ontdekken, dit wil ik doen door verschillende knoppen en tekstboxen toe te voegen aan een screenshot van de app. Op deze manier kan de gebruiker de app leren kennen zonder een saaie tekst te lezen.
 
 Breakdown:
+
 ![20796B86-12C5-49E7-815E-C12AF155BCDF_4_5005_c](https://github.com/rutgerkock/fix-the-flow-wireflow/assets/114153177/d7d1650a-f8e6-4250-b881-9b33ccbcab04)
 
 
