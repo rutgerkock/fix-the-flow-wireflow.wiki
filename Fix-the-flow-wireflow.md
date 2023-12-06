@@ -18,7 +18,7 @@ Ik ben begonnen met het screenshot in Figma, heb wat dingen nagebouwd zodat ik e
 
 
 ## Feedback 6/12
-
+Netjes gewerkt, de wireflow ziet er verzorgd en duidelijk uit!. Mooi dat je gebruik maakt van titels en numerieke volgorde. Het plaatsen van de frames mag wel wat netter, bijvoorbeeld horizontaal te weergeven.
 
 ## Bouwen
 
