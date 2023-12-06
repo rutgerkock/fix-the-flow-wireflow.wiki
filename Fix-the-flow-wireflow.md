@@ -13,4 +13,14 @@ Na de presentatie de intructions.md doorgelezen, besloten de taak in Figma te ma
 
 ## Ontwerpen
 Ik ben begonnen met het screenshot in Figma, heb wat dingen nagebouwd zodat ik er meer mee kan, zoals de ton. Ik heb knoppen toegevoegd op het scherm en tekstboxen om iets te weten te komen. Totaal zijn het 3 interacties.
+
 <img width="520" alt="Screenshot 2023-12-04 at 11 19 39" src="https://github.com/rutgerkock/fix-the-flow-wireflow/assets/114153177/8c560d66-4072-4a46-a7b4-dd8a0dcad817">
+
+
+## Feedback 6/12
+
+
+## Bouwen
+
+
+## Testen
